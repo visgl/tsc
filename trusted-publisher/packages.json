@@ -162,6 +162,12 @@
     ]
   },
   {
+    "repo": "visgl/react-fiber",
+    "packages": [
+      "@vis.gl/react-fiber"
+    ]
+  },
+  {
     "repo": "visgl/react-map-gl",
     "packages": [
       "@vis.gl/react-mapbox",
